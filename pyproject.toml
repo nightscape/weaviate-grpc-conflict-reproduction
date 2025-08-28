@@ -1,0 +1,9 @@
+[project]
+name = "weaviate-grpc-conflict-reproduction"
+version = "1.0.0"
+description = "Minimal reproduction case for weaviate-client gRPC proto conflict"
+requires-python = ">=3.10"
+dependencies = [
+    "weaviate-client>=4.15.0",  # Bundles grpc.health.v1 protos
+    "grpcio-health-checking",   # Standard gRPC health checking
+]
