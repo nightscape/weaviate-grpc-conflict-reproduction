@@ -4,6 +4,9 @@ version = "1.0.0"
 description = "Minimal reproduction case for weaviate-client gRPC proto conflict"
 requires-python = ">=3.10"
 dependencies = [
-    "weaviate-client>=4.15.0",  # Bundles grpc.health.v1 protos
-    "grpcio-health-checking",   # Standard gRPC health checking
+    "weaviate-client>=4.15.0", # Bundles grpc.health.v1 protos
+    "grpcio-health-checking", # Standard gRPC health checking
 ]
+
+[tool.uv.sources]
+weaviate-client = { git = "https://github.com/weaviate/weaviate-python-client.git", rev = "e74a802d3ddd5563603c4fdc18abaea997734aad" }

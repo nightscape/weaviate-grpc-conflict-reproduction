@@ -457,8 +457,8 @@ wheels = [
 
 [[package]]
 name = "weaviate-client"
-version = "4.16.9"
-source = { registry = "https://pypi.org/simple" }
+version = "4.17.0rc1.dev6+ge74a802d3"
+source = { git = "https://github.com/weaviate/weaviate-python-client.git?rev=e74a802d3ddd5563603c4fdc18abaea997734aad#e74a802d3ddd5563603c4fdc18abaea997734aad" }
 dependencies = [
     { name = "authlib" },
     { name = "deprecation" },
@@ -467,10 +467,6 @@ dependencies = [
     { name = "protobuf" },
     { name = "pydantic" },
     { name = "validators" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/f4/e4/6a0b1501645f17a851067fc7bd0d5b53dc9777f2818be9c43debe06eda19/weaviate_client-4.16.9.tar.gz", hash = "sha256:d461071f1ff5ebddd0fc697959628a1d8caa12af1da071401ef25583c3084eba", size = 766390, upload-time = "2025-08-20T15:00:03.924Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/1a/fc66f5f33961351c759d56453d18176849da8f64186c941183bb574b808b/weaviate_client-4.16.9-py3-none-any.whl", hash = "sha256:8b4adabaec0d513edef94c8c1de61c89a86eba3b63a4dc1acdfc9580e80199f4", size = 579098, upload-time = "2025-08-20T15:00:01.882Z" },
 ]
 
 [[package]]
@@ -485,5 +481,5 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "grpcio-health-checking" },
-    { name = "weaviate-client", specifier = ">=4.15.0" },
+    { name = "weaviate-client", git = "https://github.com/weaviate/weaviate-python-client.git?rev=e74a802d3ddd5563603c4fdc18abaea997734aad" },
 ]
